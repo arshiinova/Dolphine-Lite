@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dolphine Lite</string>
+    <string name="label_live">Live</string>
+    <string name="label_internet">Internet</string>
+    <string name="label_ping_placeholder">-- MS</string>
+    <string name="dialog_token_title">BOT TOKEN</string>
+    <string name="dialog_token_hint">ENTER TELEGRAM BOT TOKEN</string>
+    <string name="btn_save">SAVE</string>
+    <string name="btn_cancel">CANCEL</string>
+</resources>

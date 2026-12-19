@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="space_black">#000000</color>
+    <color name="spectral_white">#F0F0FA</color>
+    <color name="spectral_muted">#80F0F0FA</color>
+    <color name="ghost_surface">#1AF0F0FA</color>
+    <color name="ghost_border">#59F0F0FA</color>
+    <color name="status_green">#81C784</color>
+    <color name="status_red">#E57373</color>
+    <color name="icon_light_blue">#81D4FA</color>
+</resources>
